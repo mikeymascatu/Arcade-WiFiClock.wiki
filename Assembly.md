@@ -15,4 +15,8 @@ screws are flush with the end of the standoffs.
 
 Insert the clock module into the case, with the USB port below the standoffs (when looking at the front). The display should be approximately flush with the front of the case. Lay the case onto the stand (with the USB port on the left) and screw the 2 screws into the case until properly secured.
 
-The assembly should look like the final picture on the front. Happy timing!
+The final result should look like this: 
+![image](https://github.com/user-attachments/assets/52e8e021-4569-4694-ae5c-4ec1774af1bf)
+
+
+And that concludes the assembly of the Arcade-WiFiClock Case. Happy timing!
